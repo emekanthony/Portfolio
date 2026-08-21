@@ -1,0 +1,23 @@
+interview repository
+You just made a new file. Which command shows you what's changed? 
+git status 
+
+Your changes are ready. Which command packs them into the box? 
+git add
+
+The box is packed. Which command seals it with a message?
+git commit -m "your message"
+
+It's sealed. Which command ships it to GitHub? 
+git 
+You want to try a risky idea without touching your main work. Which command creates the side room?
+git branch 
+
+The side room exists. Which command walks you INTO it?
+git switch branch-name 
+
+The idea worked! You're back on main. Which command brings the side room's work in?
+git merge branch-name 
+
+You want to see the story of every commit so far. Which command shows the history?
+git log
