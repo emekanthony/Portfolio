@@ -1,0 +1,3 @@
+OK - sshd is running (5 process(es))
+OK - nginx is running (2 process(es))
+OK - cron is running (3 process(es))
